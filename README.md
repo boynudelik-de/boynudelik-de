@@ -1,6 +1,5 @@
-## Hi there 👋
-
-Uygar Boynudelik
+Hi, it is Ugi here 👋
+-
 
 Senior Product Manager for consumer apps and AI, based in Munich.
 
@@ -10,9 +9,9 @@ Projects
 
 * Running Coach App for Working Parents: An AI running coach for people who train around a full-time job and family life. Plans adapt to the week that actually happens, not the one in the calendar.
 
-* Property Valuation App: A tool for estimating property values from market data, built to see where AI helps and where it gets in the way in a valuation decision. [Link to repo or app]
+* Property Valuation App: A tool for estimating property values from market data, built to see where AI helps and where it gets in the way in a valuation decision. 
 
-* German Learning App for Advanced Learners: Practice for learners who have moved past intermediate German and want to work on nuance, register, and real-world language. I built it from my own experience as a C1 speaker. [Link to repo or app]
+* German Learning App for Advanced Learners: Practice for learners who have moved past intermediate German and want to work on nuance, register, and real-world language. I built it from my own experience as a C1 speaker. 
 
 **Experience**
 
